@@ -3,80 +3,115 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#17130f">
+<meta name="theme-color" content="#120f0c">
+<meta name="description" content="Kılıçla Kuvvet resmî topluluk sitesi">
 <title>Kılıçla Kuvvet</title>
 <link rel="icon" href="assets/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="#"><img src="assets/icon.png" alt=""><span>KILIÇLA KUVVET</span></a>
-  <nav><a href="#oyun">Oyun</a><a href="#galeri">Galeri</a><a href="#topluluk">Topluluk</a></nav>
-  <button id="openLogin" class="small-btn">Hesabım</button>
+<a class="brand" href="#"><img src="assets/icon.png" alt=""> KILIÇLA KUVVET</a>
+<nav><a href="#oyun">Oyun</a><a href="#galeri">Galeri</a><a href="#topluluk">Topluluk</a></nav>
+<button id="openLogin" class="outline-btn">Hesabım</button>
 </header>
 
 <main>
 <section class="hero">
-  <div class="hero-shade"></div>
-  <div class="hero-content">
-    <p class="eyebrow">KILIÇLA KUVVET • TARİHÎ MACERA</p>
-    <h1>Gücünü göster.<br><span>Adını tarihe yaz.</span></h1>
-    <p class="intro">Kendi hikâyeni yazacağın bir dünyaya hazırlan.</p>
-    <a class="gold-btn" href="#oyun">DÜNYAYI KEŞFET</a>
-  </div>
-  <div class="hero-mark">K K</div>
+<div class="shade"></div>
+<div class="hero-content">
+<p class="eyebrow">KILIÇLA KUVVET • TARİHÎ MACERA</p>
+<h1>Gücünü göster.<br><span>Adını tarihe yaz.</span></h1>
+<p>Yeni bir çağın, yeni bir mücadelenin parçası ol.</p>
+<a class="gold-btn" href="#oyun">DÜNYAYI KEŞFET</a>
+</div>
 </section>
 
 <section id="oyun" class="section split">
-  <div><p class="eyebrow">OYUN HAKKINDA</p><h2>Bir çağın kapıları açılıyor.</h2>
-  <p>Kılıçla Kuvvet'in dünyasını keşfet. Maceraya hazırlan, kendi yolunu çiz ve topluluğun bir parçası ol.</p></div>
-  <img class="concept" src="assets/acilis_konsept_16x9.png" alt="Kılıçla Kuvvet konsept görseli">
+<div><p class="eyebrow">OYUN HAKKINDA</p><h2>Bir çağın kapıları açılıyor.</h2>
+<p>Kılıçla Kuvvet dünyasını keşfet. Macerana hazırlan ve topluluğun bir parçası ol.</p></div>
+<img src="assets/acilis_konsept_16x9.png" alt="Oyun konsepti">
 </section>
 
 <section id="galeri" class="section">
-  <p class="eyebrow">GÖRSEL ARŞİV</p><h2>Dünyadan kareler</h2>
-  <img class="wide" src="assets/kapak_16x9.png" alt="Kılıçla Kuvvet oyun kapağı">
+<p class="eyebrow">GÖRSEL ARŞİV</p><h2>Dünyadan kareler</h2>
+<img class="wide" src="assets/kapak_16x9.png" alt="Kılıçla Kuvvet">
 </section>
 
 <section id="topluluk" class="community">
-  <p class="eyebrow">TOPLULUĞA KATIL</p>
-  <h2>Yolculuk birlikte başlar.</h2>
-  <p>Hesabını oluştur, topluluk haberlerini takip et.</p>
-  <button class="gold-btn" id="joinBtn">HESAP OLUŞTUR / GİRİŞ YAP</button>
+<p class="eyebrow">TOPLULUĞA KATIL</p>
+<h2>Yolculuk birlikte başlar.</h2>
+<p>Hesabını oluştur, topluluğun bir parçası ol.</p>
+<button class="gold-btn" id="joinBtn">TOPLULUĞA KATIL</button>
 </section>
 
 <section id="account" class="section account">
-  <div class="account-card">
-    <p class="eyebrow">OYUNCU HESABI</p><h2>Topluluğa giriş</h2>
-    <p id="authStatus">Henüz giriş yapılmadı.</p>
-    <input id="email" type="email" placeholder="E-posta adresin">
-    <input id="password" type="password" placeholder="Şifre" autocomplete="current-password">
-    <div class="actions">
-      <button class="gold-btn" id="loginBtn">Giriş yap</button>
-      <button class="outline-btn" id="registerBtn">Kayıt ol</button>
-    </div>
-    <button class="google-btn" id="googleBtn">Google ile devam et</button>
-    <button class="outline-btn hidden" id="logoutBtn">Çıkış yap</button>
-    <p class="notice" id="message">Hesap işlemleri Firebase üzerinden yapılır.</p>
-  </div>
+<div class="account-card">
+<p class="eyebrow">OYUNCU HESABI</p>
+<h2>Hesap girişi</h2>
+<p id="authStatus">Henüz giriş yapılmadı.</p>
+<div id="authFields">
+<input id="email" type="email" placeholder="E-posta adresin" autocomplete="email">
+<input id="password" type="password" placeholder="Şifre" autocomplete="current-password">
+<div class="actions">
+<button class="gold-btn" id="loginBtn">Giriş yap</button>
+<button class="outline-btn" id="registerBtn">Kayıt ol</button>
+</div>
+<button class="google-btn" id="googleBtn">Google ile devam et</button>
+</div>
+<button class="outline-btn hidden" id="logoutBtn">Güvenli çıkış yap</button>
+<p id="message" class="notice">Google veya e-posta adresinle giriş yap.</p>
+</div>
 </section>
 
-<section id="memberPanel" class="section panel hidden">
-  <p class="eyebrow">OYUNCU ALANI</p><h2>Üye paneli</h2>
-  <p>Hesabınla giriş yaptın.</p>
+<section id="memberPanel" class="section dashboard hidden">
+<div class="panel-heading"><div><p class="eyebrow">TOPLULUK ÜYESİ</p><h2>Oyuncu alanı</h2></div><span class="role">ÜYE</span></div>
+<p>Topluluğa hoş geldin. Hesabın aktif.</p>
+<div class="dash-grid">
+<article class="dash-card"><h3>Topluluk</h3><p>Yeni duyurular ve oyun haberleri burada paylaşılacak.</p></article>
+<article class="dash-card"><h3>Yolculuk</h3><p>Kılıçla Kuvvet dünyasındaki gelişmeleri takip et.</p></article>
+</div>
 </section>
 
-<section id="adminPanel" class="section panel hidden">
-  <p class="eyebrow">YÖNETİM</p><h2>Yönetici paneli</h2>
-  <p>Yönetici işlemleri sunucu yetkisi doğrulandıktan sonra kullanılabilir.</p>
+<section id="adminPanel" class="section dashboard hidden">
+<div class="panel-heading"><div><p class="eyebrow">TOPLULUK YÖNETİMİ</p><h2>Yönetici paneli</h2></div><span class="role admin-role">YÖNETİCİ</span></div>
+<p>Üyeleri görüntüle ve normal üye hesaplarını yönet.</p>
+<div class="toolbar"><input id="adminSearch" placeholder="E-posta veya isim ara"><button id="adminRefresh" class="outline-btn">Yenile</button></div>
+<p id="adminMessage" class="notice"></p>
+<div id="adminUsers" class="user-list"></div>
 </section>
 
-<section id="ownerPanel" class="section panel hidden">
-  <p class="eyebrow">KURUCU</p><h2>Kurucu yönetim paneli</h2>
-  <p>En üst yetkili işlemleri yalnızca sunucu tarafından kurucu olarak doğrulanan hesap kullanabilir.</p>
+<section id="ownerPanel" class="section dashboard owner-dashboard hidden">
+<div class="panel-heading"><div><p class="eyebrow">EN ÜST YETKİ • SADECE KURUCU</p><h2>Kurucu yönetim merkezi</h2></div><span class="role owner-role">KURUCU</span></div>
+<p>Tüm topluluk yönetimi ve yönetici atama yetkileri yalnızca kurucu hesabındadır.</p>
+
+<div class="dash-grid">
+<article class="dash-card"><h3>Hesap yönetimi</h3><p>Üyeleri ve yöneticileri yönet.</p></article>
+<article class="dash-card"><h3>Yetki güvenliği</h3><p>Kurucu ve yönetici hesapları normal üyeler tarafından değiştirilemez.</p></article>
+</div>
+
+<div class="management">
+<p class="eyebrow">YÖNETİCİ KADROSU</p><h3>Yönetici ata</h3>
+<div class="toolbar"><input id="newAdminEmail" type="email" placeholder="Üyenin kayıtlı e-posta adresi"><button id="addAdminBtn" class="gold-btn">Yönetici yap</button></div>
+<p class="notice">Yönetici olacak kişi önce sitede hesap oluşturmuş olmalı.</p>
+<div id="ownerAdmins" class="user-list"></div>
+</div>
+
+<div class="management">
+<p class="eyebrow">TOPLULUK</p><h3>Tüm üyeler</h3>
+<div class="toolbar"><input id="ownerSearch" placeholder="E-posta veya isim ara"><button id="ownerRefresh" class="outline-btn">Yenile</button></div>
+<p id="ownerMessage" class="notice"></p>
+<div id="ownerUsers" class="user-list"></div>
+</div>
+
+<div class="management">
+<p class="eyebrow">GÜVENLİK KAYDI</p><h3>Son yönetim işlemleri</h3>
+<div id="ownerAudit" class="user-list"></div>
+</div>
 </section>
 </main>
-<footer>© 2026 Kılıçla Kuvvet • Tüm hakları saklıdır.</footer>
+
+<footer>© 2026 Kılıçla Kuvvet • Resmî topluluk sitesi</footer>
 <script type="module" src="js/app.js"></script>
 </body>
 </html>

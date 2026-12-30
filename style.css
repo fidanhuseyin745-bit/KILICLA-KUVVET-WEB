@@ -1,2 +1,79 @@
-:root{--bg:#17130f;--panel:#211a14;--gold:#c99b50;--cream:#ead9b8;--muted:#b6a58d}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f3e8d5;font-family:Georgia,serif}a{color:inherit;text-decoration:none}.top{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:#100d0bf2;border-bottom:1px solid #6c512e;position:relative;z-index:2}.brand{display:flex;align-items:center;gap:12px;font-weight:bold;letter-spacing:2px}.brand img{width:43px;height:43px;object-fit:contain}.top nav{display:flex;gap:28px;color:var(--cream);font-size:14px}.small-btn,.outline-btn,.google-btn{border:1px solid #9b7745;background:transparent;color:var(--cream);padding:11px 17px;cursor:pointer}.hero{min-height:610px;background:url("assets/kapak_16x9.png") center/cover no-repeat;position:relative;display:flex;align-items:center;padding:8%}.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,#100c09ed 0%,#100c09a8 48%,#100c0920 100%)}.hero-content{position:relative;max-width:620px}.eyebrow{color:var(--gold);letter-spacing:3px;font-size:11px;font-weight:bold}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.05;margin:18px 0}.hero h1 span{color:var(--gold)}.intro{color:var(--cream);font-size:18px;line-height:1.7}.gold-btn{display:inline-block;background:linear-gradient(135deg,#d9b36e,#9d6c2d);border:0;color:#1b1209;padding:15px 24px;font-weight:bold;letter-spacing:1px;cursor:pointer;margin-top:15px}.hero-mark{position:absolute;right:8%;bottom:8%;font-size:clamp(45px,9vw,100px);color:#e6c17a33;border:2px solid #e6c17a33;padding:12px 24px}.section{padding:85px 8%;max-width:1250px;margin:auto}.section h2,.community h2{font-size:clamp(30px,4vw,48px);margin:12px 0 20px}.section p,.community p{color:var(--muted);line-height:1.8}.split{display:grid;grid-template-columns:1fr 1.2fr;gap:45px;align-items:center}.concept,.wide{width:100%;border:1px solid #70552f;box-shadow:0 15px 45px #0008}.wide{max-height:520px;object-fit:cover}.community{text-align:center;padding:85px 20px;background:linear-gradient(#17130fe8,#17130fe8),url("assets/acilis_konsept_16x9.png") center/cover;border-top:1px solid #594329;border-bottom:1px solid #594329}.account{display:flex;justify-content:center}.account-card{width:min(100%,460px);padding:32px;background:var(--panel);border:1px solid #70552f;box-shadow:0 15px 45px #0007}.account-card input{width:100%;padding:14px;margin:7px 0;background:#120f0c;border:1px solid #58442b;color:white}.actions{display:flex;gap:10px;flex-wrap:wrap}.google-btn{width:100%;margin-top:12px}.notice{font-size:12px}.panel{border:1px solid #70552f;background:var(--panel);margin-bottom:25px}.hidden{display:none!important}footer{text-align:center;padding:30px;color:#8e7b61;border-top:1px solid #493722;font-size:13px}@media(max-width:700px){.top{padding:0 4%;height:65px}.top nav{gap:12px;font-size:12px}.brand{font-size:11px;letter-spacing:1px}.brand img{width:34px;height:34px}.small-btn{padding:9px}.hero{min-height:570px;padding:8% 6%}.hero-mark{right:6%;bottom:5%}.split{grid-template-columns:1fr;gap:20px}.section{padding:60px 6%}}
+:root{--bg:#120f0c;--panel:#211a14;--gold:#d3a75f;--cream:#f0e2c8;--muted:#b8a88f;--line:#594329}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;background:radial-gradient(ellipse at top,#342519,var(--bg) 55%);color:#f5ead7;font-family:Georgia,serif}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+.top{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:#100d0bf2;border-bottom:1px solid #6c512e;position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:12px;font-weight:bold;letter-spacing:2px}
+.brand img{width:43px;height:43px;object-fit:contain}
+.top nav{display:flex;gap:28px;color:var(--cream);font-size:14px}
+.top nav a:hover{color:var(--gold)}
+.outline-btn,.google-btn{border:1px solid #9b7745;background:transparent;color:var(--cream);padding:11px 17px;cursor:pointer}
+.hero{min-height:630px;background:url("assets/kapak_16x9.png") center/cover no-repeat;position:relative;display:flex;align-items:center;padding:8%}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,#100c09f2,#100c09a8 55%,#100c0920)}
+.hero-content{position:relative;max-width:650px}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:11px;font-weight:bold}
+.hero h1{font-size:clamp(42px,7vw,78px);line-height:1.04;margin:18px 0}
+.hero h1 span{color:var(--gold)}
+.hero-content>p:not(.eyebrow){color:var(--cream);font-size:18px;line-height:1.7}
+.gold-btn{display:inline-block;background:linear-gradient(135deg,#e4c17e,#a97837);border:1px solid #edca8a;color:#1b1209;padding:14px 22px;font-weight:bold;letter-spacing:1px;cursor:pointer;margin-top:12px}
+.gold-btn:hover{filter:brightness(1.12)}
+.section{padding:85px 8%;max-width:1300px;margin:auto}
+.section h2,.community h2{font-size:clamp(30px,4vw,48px);margin:12px 0 20px}
+.section p,.community p{color:var(--muted);line-height:1.8}
+.split{display:grid;grid-template-columns:1fr 1.2fr;gap:45px;align-items:center}
+.split img,.wide{width:100%;border:1px solid #70552f;box-shadow:0 15px 45px #0009}
+.wide{max-height:540px;object-fit:cover}
+.community{text-align:center;padding:90px 20px;background:linear-gradient(#17130fee,#17130fee),url("assets/acilis_konsept_16x9.png") center/cover;border-block:1px solid var(--line)}
+.account{display:flex;justify-content:center}
+.account-card{width:min(100%,490px);padding:34px;background:linear-gradient(145deg,#261e16,#17120e);border:1px solid #806039;box-shadow:0 18px 55px #0008}
+.account-card input,.toolbar input{width:100%;padding:14px;margin:7px 0;background:#100d0b;border:1px solid #58442b;color:white;outline:none}
+.account-card input:focus,.toolbar input:focus{border-color:var(--gold)}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.google-btn{width:100%;margin-top:12px}
+.notice{font-size:12px;color:var(--muted)!important}
+.dashboard{border:1px solid #6b512f;background:linear-gradient(145deg,#211a14,#17120e);margin-bottom:28px;box-shadow:0 16px 50px #0005}
+.panel-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding-bottom:20px}
+.panel-heading h2{margin:7px 0}
+.role{border:1px solid #8b713e;color:#e8c987;padding:8px 13px;font:700 10px Arial;letter-spacing:2px}
+.admin-role{border-color:#6484a1;color:#b8d7ef}
+.owner-role{border-color:#c99b50;color:#f4d38e}
+.dash-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.dash-card{padding:22px;background:linear-gradient(145deg,#2a2118,#1b1510);border:1px solid #4e3a25}
+.dash-card h3{margin:10px 0}
+.dash-card p{margin-bottom:0;font-size:14px}
+.management{margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.management h3{font-size:23px;margin:7px 0 16px}
+.toolbar{display:flex;align-items:center;gap:10px;margin:12px 0}
+.toolbar input{margin:0;flex:1;min-width:0}
+.toolbar .gold-btn{margin:0;white-space:nowrap}
+.user-list{display:grid;gap:9px;margin-top:14px}
+.user-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;background:#110e0b;border:1px solid #40301f}
+.user-info{min-width:0}
+.user-info strong{display:block;overflow-wrap:anywhere;font-size:14px}
+.user-info small{display:block;color:var(--muted);margin-top:5px}
+.user-actions{display:flex;gap:7px;flex-wrap:wrap}
+.user-actions button{padding:8px 10px;font-size:12px;cursor:pointer}
+.danger-btn{border:1px solid #9c5146;color:#e8aaa0;background:#5b211c55}
+.success-btn{border:1px solid #66855f;color:#c0dfb8;background:#233d2255}
+.audit-row{padding:14px;background:#110e0b;border:1px solid #40301f;color:var(--muted);font-size:13px}
+.empty-state{padding:18px;border:1px dashed #594329;color:var(--muted);text-align:center;font-size:13px}
+.hidden{display:none!important}
+footer{text-align:center;padding:30px;color:#8e7b61;border-top:1px solid #493722;font-size:13px}
+@media(max-width:700px){
+.top{padding:0 4%;height:66px}
+.top nav{gap:12px;font-size:12px}
+.brand{font-size:11px;letter-spacing:1px}
+.brand img{width:34px;height:34px}
+.hero{min-height:570px;padding:8% 6%}
+.split{grid-template-columns:1fr;gap:20px}
+.section{padding:60px 6%}
+.panel-heading{align-items:flex-start}
+.dash-grid{grid-template-columns:1fr}
+.toolbar{align-items:stretch;flex-wrap:wrap}
+.toolbar input{flex-basis:100%}
+.toolbar .gold-btn,.toolbar .outline-btn{flex:1}
+.user-row{align-items:flex-start;flex-direction:column}
+.account-card{padding:25px}
+}
