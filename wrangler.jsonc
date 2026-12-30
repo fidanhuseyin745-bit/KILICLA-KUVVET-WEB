@@ -1,8 +1,23 @@
 {
- "$schema":"node_modules/wrangler/config-schema.json",
- "name":"kilicla-kuvvet-web",
- "main":"worker.js",
- "compatibility_date":"2026-12-17",
- "assets":{"directory":".","binding":"ASSETS","run_worker_first":["/api/*"]},
- "observability":{"enabled":true}
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kilicla-kuvvet-web",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "kilicla-kuvvet-db",
+      "database_id": "4da004cf-65ae-4cde-a507-72bc67a52502"
+    }
+  ]
 }
