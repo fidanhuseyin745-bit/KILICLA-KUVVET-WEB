@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17130f">
+<title>Kılıçla Kuvvet</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#"><img src="assets/icon.png" alt=""><span>KILIÇLA KUVVET</span></a>
+  <nav><a href="#oyun">Oyun</a><a href="#galeri">Galeri</a><a href="#topluluk">Topluluk</a></nav>
+  <button id="openLogin" class="small-btn">Hesabım</button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <p class="eyebrow">KILIÇLA KUVVET • TARİHÎ MACERA</p>
+    <h1>Gücünü göster.<br><span>Adını tarihe yaz.</span></h1>
+    <p class="intro">Kendi hikâyeni yazacağın bir dünyaya hazırlan.</p>
+    <a class="gold-btn" href="#oyun">DÜNYAYI KEŞFET</a>
+  </div>
+  <div class="hero-mark">K K</div>
+</section>
+
+<section id="oyun" class="section split">
+  <div><p class="eyebrow">OYUN HAKKINDA</p><h2>Bir çağın kapıları açılıyor.</h2>
+  <p>Kılıçla Kuvvet'in dünyasını keşfet. Maceraya hazırlan, kendi yolunu çiz ve topluluğun bir parçası ol.</p></div>
+  <img class="concept" src="assets/acilis_konsept_16x9.png" alt="Kılıçla Kuvvet konsept görseli">
+</section>
+
+<section id="galeri" class="section">
+  <p class="eyebrow">GÖRSEL ARŞİV</p><h2>Dünyadan kareler</h2>
+  <img class="wide" src="assets/kapak_16x9.png" alt="Kılıçla Kuvvet oyun kapağı">
+</section>
+
+<section id="topluluk" class="community">
+  <p class="eyebrow">TOPLULUĞA KATIL</p>
+  <h2>Yolculuk birlikte başlar.</h2>
+  <p>Hesabını oluştur, topluluk haberlerini takip et.</p>
+  <button class="gold-btn" id="joinBtn">HESAP OLUŞTUR / GİRİŞ YAP</button>
+</section>
+
+<section id="account" class="section account">
+  <div class="account-card">
+    <p class="eyebrow">OYUNCU HESABI</p><h2>Topluluğa giriş</h2>
+    <p id="authStatus">Henüz giriş yapılmadı.</p>
+    <input id="email" type="email" placeholder="E-posta adresin">
+    <input id="password" type="password" placeholder="Şifre" autocomplete="current-password">
+    <div class="actions">
+      <button class="gold-btn" id="loginBtn">Giriş yap</button>
+      <button class="outline-btn" id="registerBtn">Kayıt ol</button>
+    </div>
+    <button class="google-btn" id="googleBtn">Google ile devam et</button>
+    <button class="outline-btn hidden" id="logoutBtn">Çıkış yap</button>
+    <p class="notice" id="message">Hesap işlemleri Firebase üzerinden yapılır.</p>
+  </div>
+</section>
+
+<section id="memberPanel" class="section panel hidden">
+  <p class="eyebrow">OYUNCU ALANI</p><h2>Üye paneli</h2>
+  <p>Hesabınla giriş yaptın.</p>
+</section>
+
+<section id="adminPanel" class="section panel hidden">
+  <p class="eyebrow">YÖNETİM</p><h2>Yönetici paneli</h2>
+  <p>Yönetici işlemleri sunucu yetkisi doğrulandıktan sonra kullanılabilir.</p>
+</section>
+
+<section id="ownerPanel" class="section panel hidden">
+  <p class="eyebrow">KURUCU</p><h2>Kurucu yönetim paneli</h2>
+  <p>En üst yetkili işlemleri yalnızca sunucu tarafından kurucu olarak doğrulanan hesap kullanabilir.</p>
+</section>
+</main>
+<footer>© 2026 Kılıçla Kuvvet • Tüm hakları saklıdır.</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
